@@ -437,9 +437,9 @@ function bindSiteConfig() {
     heroSlot.innerHTML = createMediaMarkup({
       image: SITE_CONFIG.heroImage,
       imageTarget: SITE_CONFIG.heroImageTarget,
-      title: `${SITE_CONFIG.companyName} Facility`,
+      title: `${SITE_CONFIG.contactName} — ${SITE_CONFIG.companyName}`,
       iconKey: "hero",
-      ratioLabel: "1200 × 900 px (4:3)",
+      ratioLabel: "1200 × 1600 px (3:4)",
       dark: true,
     });
   }
