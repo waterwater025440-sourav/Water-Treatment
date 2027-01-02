@@ -37,8 +37,8 @@ const SITE_CONFIG = {
     5: { open: 630, close: 1140 }, // Fri
     6: { open: 630, close: 900 }, // Sat: 10:30 – 15:00
   },
-  heroImage: "",
-  heroImageTarget: "assets/images/hero-facility.jpg",
+  heroImage: "assets/images/hero-facility.jpeg",
+  heroImageTarget: "assets/images/hero-facility.jpeg",
   aboutImage: "",
   aboutImageTarget: "assets/images/about-team.jpg",
 };
